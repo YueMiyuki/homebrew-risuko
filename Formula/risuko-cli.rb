@@ -1,28 +1,28 @@
 class RisukoCli < Formula
   desc "Risuko command-line interface — full-featured download manager"
   homepage "https://risuko.vercel.app"
-  version "1.2.0"
+  version "1.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/yuemiyuki/risuko/releases/download/v#{version}/risuko-cli-darwin-arm64.tar.gz"
-      sha256 "98506d189111a785dbdf05c3aa99fddf8cf0b155989dceafa8124a16a2bd135b"
+      sha256 "21fe643ada653418a33de6e383d66fd934dd09cbb9ab37ad5d7c3b73f0eb2414"
     end
     on_intel do
       url "https://github.com/yuemiyuki/risuko/releases/download/v#{version}/risuko-cli-darwin-x64.tar.gz"
-      sha256 "49041c2846e790fe2c7d5569f53c130b6c9c4323b2a7b3ce4c8ae54229a1b20a"
+      sha256 "654aa83b191558f15a037b290496777b6d4c64e463415b133fb3f49b1f794de5"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/yuemiyuki/risuko/releases/download/v#{version}/risuko-cli-linux-arm64.tar.gz"
-      sha256 "9afe0a23d980b0cf74a5bdf44b606348e0a689aaed79b2fa942c41a8a4ad6043"
+      sha256 "61238bc5703365aae6208b5f938544b1eda66a21dbbe5b4ea9f37504c822b1ad"
     end
     on_intel do
       url "https://github.com/yuemiyuki/risuko/releases/download/v#{version}/risuko-cli-linux-x64.tar.gz"
-      sha256 "971e90a042c8b5bfa61b0a9c244b6e66edcf1f6d3f33b4025c6d2ec454b1c9a2"
+      sha256 "b779bf9de162efb2396e8968f915c3be9bbb321e1f92701eba72d3e12f464fa5"
     end
   end
 
