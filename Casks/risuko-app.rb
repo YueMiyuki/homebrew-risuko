@@ -1,14 +1,14 @@
 cask "risuko-app" do
-  version "1.3.0"
+  version "2.0.0"
 
   on_arm do
-    sha256 "aaa987922e03bd8afcdda9cc844be39cf1aa319aca69a022863d40cf6d818799"
+    sha256 "09ef92181e5d27445a1b44c612ae8a2ab74b45c2ec2277e92591ff655dd664f0"
 
     url "https://github.com/yuemiyuki/risuko/releases/download/v#{version}/Risuko_#{version}_darwin_arm64.dmg",
         verified: "github.com/yuemiyuki/risuko/"
   end
   on_intel do
-    sha256 "00587da0fd49b42f1ef073e23823d50416fa9c610da06d2b45d5fa312bca98ad"
+    sha256 "09983a9e45f8d39fdce39f0da93a2021842f8ca04b7893c0e7c41feee28a77ee"
 
     url "https://github.com/yuemiyuki/risuko/releases/download/v#{version}/Risuko_#{version}_darwin_x64.dmg",
         verified: "github.com/yuemiyuki/risuko/"
