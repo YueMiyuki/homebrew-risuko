@@ -4,14 +4,12 @@ cask "risuko-app" do
   on_arm do
     sha256 "55245ff40a721c27adc5b9161dffc940829b56cd6a6740e2df7f4d2f7c0c9ddb"
 
-    url "https://github.com/yuemiyuki/risuko/releases/download/v#{version}/Risuko_#{version}_darwin_arm64.dmg",
-        verified: "github.com/yuemiyuki/risuko/"
+    url "https://github.com/yuemiyuki/risuko/releases/download/v#{version}/Risuko_#{version}_darwin_arm64.dmg"
   end
   on_intel do
     sha256 "9ee7071ae625c98e65397e2be95106fd6713d60d82ae6ed5ff72c11b9f226f3f"
 
-    url "https://github.com/yuemiyuki/risuko/releases/download/v#{version}/Risuko_#{version}_darwin_x64.dmg",
-        verified: "github.com/yuemiyuki/risuko/"
+    url "https://github.com/yuemiyuki/risuko/releases/download/v#{version}/Risuko_#{version}_darwin_x64.dmg"
   end
 
   name "Risuko"
@@ -22,8 +20,6 @@ cask "risuko-app" do
     url :url
     strategy :github_latest
   end
-
-  depends_on macos: :catalina
 
   app "Risuko.app"
 
